@@ -1,0 +1,27 @@
+h1{
+    color: rgb(215, 9, 9);
+    font-weight: bold;
+    height: 100px;
+    width: 50px;
+
+    display: flex;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-gap: 10px;
+
+}
+/* header{
+    align-self: center;
+
+}
+/* main{ */
+    /* order:2;
+} */ */
+
+.s{
+    padding: 30px;
+    background: rgb(2, 900, 900);
+    text-align: center;
+    color: white;
+
+}

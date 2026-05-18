@@ -1,0 +1,51 @@
+<footer class="mt-6 text-center text-gray-500 text-sm">
+            ផ្អែកលើមគ្គុទ្ទេសក៍សិក្សាមូលដ្ឋានគ្រឹះ SQL &copy; ២០២៦
+        </footer>
+    </div>
+
+    <script>
+        const vocabulary = [
+            { word: "SELECT", def: "ពាក្យបញ្ជាសម្រាប់ទាញយកទិន្នន័យពីតារាង។" },
+            { word: "WHERE", def: "Clause សម្រាប់កំណត់លក្ខខណ្ឌតក្កវិជ្ជាដើម្បីចម្រាញ់យកជួរដេក (Rows)។" },
+            { word: "DISTINCT", def: "ពាក្យគន្លឹះសម្រាប់ដកតម្លៃដែលស្ទួនចេញ និងបង្ហាញតែតម្លៃប្លែកៗគ្នា។" },
+            { word: "AVG()", def: "មុខងារបូកសរុបសម្រាប់រកតម្លៃមធ្យមភាគ (Average)។" },
+            { word: "IS NULL", def: "ប្រតិបត្តិករសម្រាប់ឆែករកមើលប្រឡោះដែលគ្មានទិន្នន័យ។" },
+            { word: "JOIN", def: "បច្ចេកទេសសម្រាប់ភ្ជាប់តារាងពីរ ឬច្រើនបញ្ចូលគ្នា។" },
+            { word: "Subquery", def: "សំណួរ (Query) ដែលស្ថិតនៅខាងក្នុងសំណួរមួយទៀត។" }
+        ];
+
+        function loadVocab() {
+            const container = document.getElementById('vocab-list');
+            container.innerHTML = vocabulary.map(item => `
+                <div class="p-3 border-b border-gray-100">
+                    <span class="font-bold text-blue-600">${item.word}:</span>
+                    <span class="text-gray-600 text-sm">${item.def}</span>
+                </div>
+            `).join('');
+        }
+
+        function showSection(sectionId) {
+            // Hide all sections
+            document.querySelectorAll('.section-content').forEach(s => s.classList.add('hidden'));
+            // Show target section
+            document.getElementById('section-' + sectionId).classList.remove('hidden');
+            
+            // Update tabs
+            document.querySelectorAll('.tab-btn').forEach(b => {
+                b.classList.remove('text-blue-600', 'border-b-2', 'border-blue-600');
+                b.classList.add('text-gray-600');
+            });
+            const activeTab = document.getElementById('tab-' + sectionId);
+            activeTab.classList.remove('text-gray-600');
+            activeTab.classList.add('text-blue-600', 'border-b-2', 'border-blue-600');
+        }
+
+        function toggleAnswer(id) {
+            const el = document.getElementById('ans-' + id);
+            el.classList.toggle('hidden');
+        }
+
+        window.onload = loadVocab;
+    </script>
+</body>
+</html>

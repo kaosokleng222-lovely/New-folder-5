@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    background: color(srgb red green blue);
+    padding: 20px;
+    height: 100vh;
+    /*Grid Stuff here*/
+    grid-template-columns: ifr minmax(150px, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+
+
+
+    display: grid;
+    grid-template-columns: [start] 100px 100px [end];
+    grid-template-rows: [start] 100px 100px [end];
+    grid-gap: 10px;
+
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+aside{
+    background-color: rgb(8, 86, 8);
+    grid-column: 1 / 2;
+    grid-row: 2 / end;
+}
+
+.header{
+    background-color: rgb(86, 8, 8);
+    grid-column: start / end;
+    grid-row: start / 2;
+
+}

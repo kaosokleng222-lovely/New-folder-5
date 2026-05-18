@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SQL Fundamentals Study Guide App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;700&display=swap');
+        body {
+            font-family: 'Kantumruy Pro', sans-serif;
+            background-color: #f0f2f5;
+        }
+        .card {
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+    <div class="max-w-4xl mx-auto">
+        <!-- Header -->
+        <header class="bg-blue-600 text-white p-6 rounded-t-2xl shadow-lg">
+            <h1 class="text-2xl md:text-3xl font-bold">មគ្គុទ្ទេសក៍សិក្សាមូលដ្ឋានគ្រឹះ SQL</h1>
+            <p class="opacity-90 mt-2">វិជ្ជា៖ ការគ្រប់គ្រងមូលដ្ឋានទិន្នន័យ (Database Management)</p>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="bg-white shadow-md flex border-b">
+            <button onclick="showSection('summary')" class="tab-btn flex-1 py-4 px-2 font-bold text-blue-600 border-b-2 border-blue-600" id="tab-summary">សេចក្តីសង្ខេប</button>
+            <button onclick="showSection('concepts')" class="tab-btn flex-1 py-4 px-2 font-bold text-gray-600" id="tab-concepts">គោលការណ៍គ្រឹះ</button>
+            <button onclick="showSection('vocab')" class="tab-btn flex-1 py-4 px-2 font-bold text-gray-600" id="tab-vocab">វាក្យសព្ទ</button>
+            <button onclick="showSection('questions')" class="tab-btn flex-1 py-4 px-2 font-bold text-gray-600" id="tab-questions">សំណួរសំខាន់ៗ</button>
+        </nav>
+
+        <!-- Content Sections -->
+        <main class="bg-white p-6 rounded-b-2xl shadow-lg min-h-[400px]">
+            
+            <!-- Summary Section -->
+            <section id="section-summary" class="section-content">
+                <h2 class="text-xl font-bold mb-4 text-blue-800">សេចក្តីសង្ខេបនៃមេរៀន</h2>
+                <p class="text-gray-700 leading-relaxed">
+                    មគ្គុទ្ទេសក៍នេះគ្របដណ្តប់លើគោលការណ៍គ្រឹះនៃ SQL ដែលជាភាសាមិនមែនជានីតិវិធី (Nonprocedural) សម្រាប់គ្រប់គ្រង និងទាញយកទិន្នន័យពី RDBMS។ វារួមបញ្ចូលទាំងរបៀបប្រើប្រាស់ពាក្យបញ្ជា SELECT ដើម្បីបង្កើតរបាយការណ៍ ការដាក់លក្ខខណ្ឌចម្រាញ់ទិន្នន័យ ការប្រើប្រាស់មុខងារគណិតវិទ្យា និងការយល់ដឹងពីលំដាប់នៃដំណើរការរបស់ Database Engine។
+                </p>
+                <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="p-4 bg-blue-50 border-l-4 border-blue-500 rounded">
+                        <h3 class="font-bold">ប្រធានបទគ្របដណ្តប់៖</h3>
+                        <ul class="list-disc ml-5 mt-2 space-y-1 text-sm">
+                            <li>ប្រភេទនៃភាសា SQL (DML, DDL, TCL, DCL)</li>
+                            <li>បច្ចេកទេសទាញយកទិន្នន័យ</li>
+                            <li>មុខងារបូកសរុប និងលក្ខខណ្ឌ</li>
+                            <li>ទំនាក់ទំនងរវាងតារាង (Joins & Subqueries)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
